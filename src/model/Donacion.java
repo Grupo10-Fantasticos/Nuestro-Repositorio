@@ -1,5 +1,7 @@
 package model;
 
+// creacion de clase donacion 
+
 public class Donacion {
 
 	 private int id;
